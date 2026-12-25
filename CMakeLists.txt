@@ -1452,6 +1452,7 @@ else() # library
 			src/platform/libretro/filesystem_libretro.h
 			src/platform/libretro/input_buttons.cpp
 			src/platform/libretro/ui.cpp
+			src/platform/libretro/probe.cpp
 			src/platform/libretro/ui.h
 			src/platform/libretro/midiout_device.cpp
 			src/platform/libretro/midiout_device.h)
